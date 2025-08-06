@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "regina phalange"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1753908460773,
+      "content": "\u00d9\u0081\u00d8\u00b1\u00d8\u00af\u00d8\u00a7 \u00d8\u00b5\u00d8\u00a8\u00d8\u00ad \u00d8\u00a7\u00d9\u0088\u00d9\u0084 \u00d9\u0088\u00d9\u0082\u00d8\u00aa \u00d8\u00a8\u00d9\u0087\u00d8\u00b4 \u00d9\u0085\u00db\u008c\u00da\u00af\u00d9\u0085",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "regina phalange",
+      "timestamp_ms": 1753891518098,
+      "content": "\u00d8\u00a8\u00d9\u0087\u00d8\u00b4 \u00d8\u00a8\u00da\u00af\u00d9\u0088 \u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b4 \u00d9\u0085\u00db\u008c\u00d9\u0081\u00d9\u0087\u00d9\u0085\u00d9\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1753890390395,
+      "content": "\u00f0\u009f\u0098\u0082\u00f0\u009f\u0098\u0082\u00d8\u00aa\u00d8\u00b1\u00d8\u00ac\u00d9\u0085\u00d9\u0087 \u00da\u00a9\u00d9\u0086",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "regina phalange",
+      "timestamp_ms": 1753889698805,
+      "content": "\u00d9\u00be\u00db\u008c\u00d8\u00b4 \u00d9\u00be\u00db\u008c\u00d8\u00b4 \u00d9\u00be\u00db\u008c\u00d8\u00b4 \u00d9\u00be\u00db\u008c\u00d8\u00b4 \u00d9\u00be\u00db\u008c\u00d8\u00b4 \u00d9\u00be\u00db\u008c\u00d8\u00b4 \u00d9\u00be\u00db\u008c\u00d8\u00b4 \u00d9\u00be\u00db\u008c\u00d8\u00b4 \u00d9\u00be\u00db\u008c\u00d8\u00b4",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3688027888649656354"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "regina phalange",
+  "is_still_participant": true,
+  "thread_path": "inbox/reginaphalange_1774263187295271",
+  "magic_words": [
+    
+  ]
+}

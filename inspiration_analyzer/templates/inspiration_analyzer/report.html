@@ -1,0 +1,27 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <h2>داشبورد محتوا: تحلیل منابع الهام</h2>
+    <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+    <hr>
+
+    {% if error %}
+        <p style="color: red;"><strong>خطا:</strong> {{ error }}</p>
+    {% else %}
+        <div>
+            <h3>برترین حساب‌های ذخیره شده توسط شما</h3>
+            <p>اینها حساب‌هایی هستند که شما بیشترین پست‌ها را از آنها ذخیره کرده‌اید. این لیست می‌تواند منابع الهام شما را نشان دهد.</p>
+            <small>بر اساس فایل: <code>saved_posts.json</code></small>
+
+            {% if top_creators %}
+                <ol>
+                    {% for username, count in top_creators %}
+                        <li><strong>{{ username }}</strong> ({{ count }} پست ذخیره شده)</li>
+                    {% endfor %}
+                </ol>
+            {% else %}
+                <p>هیچ داده‌ای برای نمایش این گزارش یافت نشد.</p>
+            {% endif %}
+        </div>
+    {% endif %}
+{% endblock %}

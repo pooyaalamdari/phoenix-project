@@ -1,0 +1,40 @@
+{
+  "searches_keyword": [
+    {
+      "title": "",
+      "media_map_data": {
+        
+      },
+      "string_map_data": {
+        "Search": {
+          "href": "",
+          "value": "power mecani",
+          "timestamp": 0
+        },
+        "Time": {
+          "href": "",
+          "value": "",
+          "timestamp": 1754042490
+        }
+      }
+    },
+    {
+      "title": "",
+      "media_map_data": {
+        
+      },
+      "string_map_data": {
+        "Search": {
+          "href": "",
+          "value": "\u00d8\u00b5\u00d9\u0081\u00d9\u0088\u00db\u008c",
+          "timestamp": 0
+        },
+        "Time": {
+          "href": "",
+          "value": "",
+          "timestamp": 1753371517
+        }
+      }
+    }
+  ]
+}

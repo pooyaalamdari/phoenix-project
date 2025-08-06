@@ -1,0 +1,63 @@
+{
+  "participants": [
+    {
+      "name": "mahdi ranji"
+    },
+    {
+      "name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "mahdi ranji",
+      "timestamp_ms": 1745873723714,
+      "content": "\u00d9\u0086\u00d9\u0088\u00d8\u00b4 \u00d8\u00ac\u00d8\u00a7\u00d9\u0086",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3620911994971013708"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mahdi ranji",
+      "timestamp_ms": 1745873713878,
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3620911067895453521"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mahdi ranji",
+      "timestamp_ms": 1745467806428,
+      "content": "\u00d8\u00b3\u00d8\u00a7\u00d8\u00ba\u00d9\u0088\u00d9\u0084",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3617528926993662570"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mahdi ranji",
+      "timestamp_ms": 1745427190077,
+      "content": "\u00d8\u00b9\u00d8\u00a7\u00d9\u0084\u00db\u008c",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3617111596900430588"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "mahdi ranji",
+  "is_still_participant": true,
+  "thread_path": "inbox/mahdiranji_1754003546000476",
+  "magic_words": [
+    
+  ]
+}

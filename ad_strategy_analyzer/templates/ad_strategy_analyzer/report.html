@@ -1,0 +1,65 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد استراتژیک: مهندسی معکوس تبلیغات</h2>
+        <a href="{% url 'dashboard' %}" class="btn btn-secondary btn-sm mb-3">
+            <i class="bi bi-arrow-right-circle me-2"></i>بازگشت به داشبورد اصلی
+        </a>
+
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <p>تعداد کل تبلیغ‌دهندگانی که شما را هدف گرفته‌اند: <strong>{{ total_advertisers }}</strong></p>
+            <small>بر اساس فایل: <code>advertisers_using_your_activity_or_information.json</code></small>
+
+            <div class="row mt-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-header"><h4>هدف‌گیری بر اساس لیست مشتری</h4></div>
+                        <div class="card-body">
+                            <p class="small text-muted">این شرکت‌ها لیستی از مشتریان (مثلاً ایمیل یا شماره تلفن) را به اینستاگرام داده‌اند و شما در آن لیست بوده‌اید.</p>
+                            {% if by_data_file %}
+                                <ul class="list-group list-group-flush">
+                                {% for advertiser in by_data_file %}
+                                    <li class="list-group-item">{{ advertiser }}</li>
+                                {% endfor %}
+                                </ul>
+                            {% else %}<p>موردی یافت نشد.</p>{% endif %}
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-header"><h4>هدف‌گیری بر اساس بازاریابی مجدد</h4></div>
+                        <div class="card-body">
+                            <p class="small text-muted">شما قبلاً از وب‌سایت یا اپلیکیشن این شرکت‌ها بازدید کرده‌اید.</p>
+                            {% if by_remarketing %}
+                                <ul class="list-group list-group-flush">
+                                {% for advertiser in by_remarketing %}
+                                    <li class="list-group-item">{{ advertiser }}</li>
+                                {% endfor %}
+                                </ul>
+                            {% else %}<p>موردی یافت نشد.</p>{% endif %}
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-header"><h4>هدف‌گیری بر اساس بازدید حضوری</h4></div>
+                         <div class="card-body">
+                            <p class="small text-muted">شما از فروشگاه فیزیکی این شرکت‌ها بازدید کرده‌اید.</p>
+                            {% if by_store_visit %}
+                                <ul class="list-group list-group-flush">
+                                {% for advertiser in by_store_visit %}
+                                    <li class="list-group-item">{{ advertiser }}</li>
+                                {% endfor %}
+                                </ul>
+                            {% else %}<p>موردی یافت نشد.</p>{% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

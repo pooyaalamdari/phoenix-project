@@ -1,0 +1,128 @@
+{
+  "participants": [
+    {
+      "name": "A.A.A.S"
+    },
+    {
+      "name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "A.A.A.S",
+      "timestamp_ms": 1748355644600,
+      "content": "\u00da\u00af\u00d8\u00af \u00da\u00af\u00d8\u00b2\u00d9\u0085\u00d8\u00a7\u00d8\u00ae\u00d8\u00a7",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "A.A.A.S",
+      "timestamp_ms": 1748355598028,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "A.A.A.S",
+      "timestamp_ms": 1748355597067,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c",
+      "timestamp_ms": 1748345988186,
+      "content": "\u00f0\u009f\u0098\u008a\u00f0\u009f\u0098\u008a\u00f0\u009f\u0098\u008a",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "A.A.A.S"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c",
+      "timestamp_ms": 1748345977470,
+      "content": "https://www.instagram.com/arazcars?igsh=MXhhZnpqeXdibTlseQ==",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "A.A.A.S"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/_u/babak_atigh_car",
+        "profile_share_username": "babak_atigh_car",
+        "profile_share_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d9\u0088 \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00d9\u008a\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00d9\u008a"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "A.A.A.S",
+      "timestamp_ms": 1747193462053,
+      "content": "\u00d9\u0082\u00d8\u00b1\u00d9\u0085\u00d8\u00b2 \u00d8\u00ae\u00db\u008c\u00d9\u0084\u00db\u008c\u00db\u008c\u00db\u008c\u00db\u008c \u00d8\u00a8\u00d9\u0087\u00d8\u00aa \u00d9\u0085\u00db\u008c\u00d8\u00a7\u00d8\u00af\u00e2\u009d\u00a4\u00ef\u00b8\u008f\u00e2\u0080\u008d\u00f0\u009f\u0094\u00a5",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3631809442694085495"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "A.A.A.S",
+      "timestamp_ms": 1745728529669,
+      "content": "\u00d8\u00a7\u00d8\u00b2 \u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00aa \u00d8\u00a8\u00db\u008c\u00d8\u00b4\u00d8\u00aa\u00d8\u00b1 \u00d8\u00a8\u00d8\u00b2\u00d8\u00a7\u00d8\u00b1\u00f0\u009f\u0092\u009a",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3619521998414281646"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "A.A.A.S",
+      "timestamp_ms": 1745726066892,
+      "content": "\u00d8\u00a7\u00d8\u00b2 \u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00aa\u00d8\u00aa \u00d8\u00a8\u00db\u008c\u00d8\u00b4\u00d8\u00aa\u00d8\u00b1 \u00d8\u00a8\u00d8\u00b2\u00d8\u00a7\u00d8\u00b1\u00f0\u009f\u0092\u009a",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3619521998414281646"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "A.A.A.S",
+      "timestamp_ms": 1744255666145,
+      "content": "\u00d8\u00a8\u00d9\u0087 \u00d8\u00a8\u00d9\u0087",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3607198930409041793"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "A.A.A.S",
+  "is_still_participant": true,
+  "thread_path": "inbox/aaas_1673511660717018",
+  "magic_words": [
+    
+  ]
+}

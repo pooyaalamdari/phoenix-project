@@ -1,0 +1,28 @@
+{
+  "participants": [
+    {
+      "name": "\u00d9\u00be\u00d8\u00b1\u00d8\u00b3\u00d8\u00aa\u00d9\u0088 \u00d9\u0082\u00d8\u00a7\u00d8\u00b6\u00db\u008c | \u00d8\u00b3\u00d9\u0081\u00d8\u00b1 \u00d9\u0088 \u00d8\u00b4\u00d8\u00a7\u00d8\u00af\u00db\u008c"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1733591489649,
+      "content": "\u00d8\u00ac\u00d9\u0084\u00d9\u0081\u00d8\u00a7 \u00d9\u0087\u00d9\u0085 \u00d8\u00aa\u00d8\u00b4\u00d8\u00b1\u00db\u008c\u00d9\u0081 \u00d8\u00a8\u00db\u008c\u00d8\u00a7\u00d8\u00b1\u00db\u008c\u00d9\u0086 \u00d8\u00ae\u00d9\u0088\u00d8\u00b4\u00d8\u00a7\u00d9\u0084 \u00d9\u0085\u00db\u008c\u00d8\u00b4\u00db\u008c\u00d9\u0085 :))",
+      "share": {
+        "link": "https://instagram.com/stories/parastooghazi/3517939448760873364"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e2\u0080\u008e\u00d9\u00be\u00d8\u00b1\u00d8\u00b3\u00d8\u00aa\u00d9\u0088 \u00d9\u0082\u00d8\u00a7\u00d8\u00b6\u00db\u008c | \u00d8\u00b3\u00d9\u0081\u00d8\u00b1 \u00d9\u0088 \u00d8\u00b4\u00d8\u00a7\u00d8\u00af\u00db\u008c\u00e2\u0080\u008e",
+  "is_still_participant": true,
+  "thread_path": "inbox/prstwqadysfrwshady_1579535750101350",
+  "magic_words": [
+    
+  ]
+}

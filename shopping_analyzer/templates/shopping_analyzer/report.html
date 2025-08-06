@@ -1,0 +1,56 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد استراتژیک: تحلیل علاقه‌مندی‌های خرید</h2>
+        <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+        <hr>
+
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <p>تعداد کل محصولات مشاهده شده: <strong>{{ total_items_viewed }}</strong></p>
+            <small>بر اساس فایل: <code>recently_viewed_items.json</code></small>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header"><h4>محصولات پربازدید توسط شما</h4></div>
+                        <div class="card-body">
+                            {% if top_products %}
+                                <ol class="list-group list-group-flush">
+                                {% for product, count in top_products %}
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        {{ product }}
+                                        <span class="badge bg-success rounded-pill">{{ count }} بار</span>
+                                    </li>
+                                {% endfor %}
+                                </ol>
+                            {% else %}
+                                <p>داده‌ای یافت نشد.</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header"><h4>فروشگاه‌های پربازدید (رقبا)</h4></div>
+                        <div class="card-body">
+                            {% if top_merchants %}
+                                <ol class="list-group list-group-flush">
+                                {% for merchant, count in top_merchants %}
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        @{{ merchant }}
+                                        <span class="badge bg-warning text-dark rounded-pill">{{ count }} بار</span>
+                                    </li>
+                                {% endfor %}
+                                </ol>
+                            {% else %}
+                                <p>داده‌ای یافت نشد.</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

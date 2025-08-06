@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "samish_._._._"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "samish_._._._",
+      "timestamp_ms": 1746121971234,
+      "content": "\u00d8\u00a8\u00d9\u0084\u00d9\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1746121865531,
+      "content": "\u00d9\u0081\u00d9\u0082\u00d8\u00b7 \u00d9\u0087\u00d8\u00b1 \u00da\u00a9\u00d8\u00b3\u00db\u008c \u00da\u00a9\u00d9\u0087 \u00d9\u0082\u00d8\u00b5\u00d8\u00af \u00d8\u00ac\u00d8\u00af\u00db\u008c \u00d8\u00af\u00d8\u00a7\u00d8\u00b1\u00d9\u0087\u00d8\u009f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "samish_._._._",
+      "timestamp_ms": 1725534877970,
+      "content": "\u00d8\u00a7\u00d9\u0088\u00d9\u0086\u00d8\u00a7 \u00d8\u00a8\u00d9\u0084\u00d8\u00af \u00d9\u0086\u00db\u008c\u00d8\u00b3\u00d8\u00aa\u00d9\u0086\u00f0\u009f\u0099\u0082\u00e2\u0080\u008d\u00e2\u0086\u0095\u00ef\u00b8\u008f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya",
+          "timestamp": 1725535109
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1725534752746,
+      "content": "\u00d8\u00a7\u00d8\u00b5\u00d9\u0084\u00d8\u00a7 \u00d9\u0087\u00d9\u0085 \u00da\u00af\u00d9\u0088\u00da\u00af\u00d9\u0084 \u00d9\u0082\u00d8\u00a7\u00d8\u00a8\u00d9\u0084\u00db\u008c\u00d8\u00aa image search \u00d9\u0086\u00d8\u00af\u00d8\u00a7\u00d8\u00b1\u00d9\u0087! \u00f0\u009f\u0098\u008f\u00f0\u009f\u0098\u0082",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "samish_._._._",
+  "is_still_participant": true,
+  "thread_path": "inbox/samish_____673709234013443",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,71 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد اینسایت رسمی اینستاگرام</h2>
+        <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+        {% if kpis.date_range %}
+            <p class="text-muted">داده‌های مربوط به بازه زمانی: <strong>{{ kpis.date_range }}</strong></p>
+        {% endif %}
+        <hr>
+
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card text-center h-100">
+                        <div class="card-header">اکانت‌های درگیر شده (Accounts Engaged)</div>
+                        <div class="card-body">
+                            <h3 class="card-title display-4">{{ kpis.accounts_engaged }}</h3>
+                            <p class="card-text text-muted">{{ kpis.accounts_engaged_delta }}</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center h-100">
+                        <div class="card-header">مجموع تعاملات با محتوا</div>
+                        <div class="card-body">
+                            <h3 class="card-title display-4">{{ kpis.content_interactions }}</h3>
+                            <p class="card-text text-muted">{{ kpis.content_interactions_delta }}</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center h-100">
+                         <div class="card-header">تفکیک تعامل (فالوور / غیرفالوور)</div>
+                        <div class="card-body">
+                            <h5 class="card-title">{{ kpis.engaged_by_follow_type }}</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-header"><h4>جزئیات تعامل پست‌ها (مجموع: {{ kpis.post_interactions }})</h4></div>
+                        <div class="card-body row text-center">
+                            <div class="col"><strong>لایک:</strong> <p class="fs-4">{{ kpis.post_likes }}</p></div>
+                            <div class="col"><strong>کامنت:</strong> <p class="fs-4">{{ kpis.post_comments }}</p></div>
+                            <div class="col"><strong>اشتراک‌گذاری:</strong> <p class="fs-4">{{ kpis.post_shares }}</p></div>
+                            <div class="col"><strong>ذخیره:</strong> <p class="fs-4">{{ kpis.post_saves }}</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card text-center">
+                        <div class="card-header">تعاملات استوری‌ها</div>
+                        <div class="card-body"><h3 class="card-title display-5">{{ kpis.story_interactions }}</h3></div>
+                    </div>
+                </div>
+                 <div class="col-md-6">
+                    <div class="card text-center">
+                        <div class="card-header">تعاملات ریلز (مجموع: {{ kpis.reels_interactions }})</div>
+                         <div class="card-body">
+                            <p><strong>لایک ریلز:</strong> {{ kpis.reels_likes }}</p>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

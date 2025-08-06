@@ -1,0 +1,44 @@
+{
+  "apps_and_websites_off_meta_activity": [
+    {
+      "name": "Invideo ",
+      "events": [
+        {
+          "id": 220352684373017,
+          "type": "ADD_TO_CART",
+          "timestamp": 1751664300
+        }
+      ]
+    },
+    {
+      "name": "Adobe",
+      "events": [
+        {
+          "id": 1772359959706965,
+          "type": "PAGE_VIEW",
+          "timestamp": 1750857180
+        }
+      ]
+    },
+    {
+      "name": "RealtimeBoard",
+      "events": [
+        {
+          "id": 1788119838315928,
+          "type": "CUSTOM",
+          "timestamp": 1750856460
+        }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "events": [
+        {
+          "id": 468742119653388,
+          "type": "CUSTOM",
+          "timestamp": 1749288120
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "participants": [
+    {
+      "name": "Abbas Dolati"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Abbas Dolati",
+      "timestamp_ms": 1743103026617,
+      "content": "\u00f0\u009f\u0092\u0099",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1743102764013,
+      "content": "\u00d9\u0084\u00d8\u00b7\u00d9\u0081 \u00d8\u00a7\u00d9\u0084\u00d8\u00af\u00db\u008c\u00d9\u0086",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1743102755779,
+      "content": "\u00d8\u00ac\u00d8\u00a7\u00d9\u0086\u00db\u008c\u00d9\u0085 \u00d8\u00b3\u00d8\u00a7\u00d9\u0086 \u00d8\u00b9\u00d8\u00a8\u00d8\u00a7\u00d8\u00b3 \u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Abbas Dolati",
+      "timestamp_ms": 1743102727878,
+      "content": "\u00d8\u00ad\u00d8\u00a7\u00d8\u00ac \u00d9\u00be\u00d9\u0088\u00db\u008c\u00d8\u00a7 \u00d9\u0085\u00d8\u00a8\u00d8\u00a7\u00d8\u00b1\u00d9\u0087\u00d8\u00af\u00db\u008c \u00da\u00a9\u00db\u008c\u00d8\u00b4\u00db\u008c",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3597727808995189680"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Abbas Dolati",
+  "is_still_participant": true,
+  "thread_path": "inbox/abbasdolati_459283662132972",
+  "magic_words": [
+    
+  ]
+}

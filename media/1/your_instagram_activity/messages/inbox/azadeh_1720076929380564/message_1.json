@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "azadeh"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "azadeh",
+      "timestamp_ms": 1748637040987,
+      "content": "\u00f0\u009f\u0098\u008d",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya"
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3643991671943757667"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1748263078364,
+      "content": "\u00f0\u009f\u00a5\u00b2\u00e2\u009c\u008c\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "azadeh",
+      "timestamp_ms": 1748262185145,
+      "content": "\u00f0\u009f\u0098\u0094\u00f0\u009f\u00a7\u0091\u00e2\u0080\u008d\u00f0\u009f\u008e\u0093\u00f0\u009f\u00a7\u0091\u00e2\u0080\u008d\u00f0\u009f\u008e\u0093\u00f0\u009f\u00a7\u0091\u00e2\u0080\u008d\u00f0\u009f\u008e\u0093",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3640910223766555452"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "azadeh",
+  "is_still_participant": true,
+  "thread_path": "inbox/azadeh_1720076929380564",
+  "magic_words": [
+    
+  ]
+}

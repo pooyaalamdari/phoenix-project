@@ -1,0 +1,48 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد امنیت: گزارش حساب‌های محدود شده (Restricted)</h2>
+        <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+        <hr>
+        
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <div class="card">
+                <div class="card-header">
+                    <h4>لیست کاربرانی که شما محدود کرده‌اید (مرتب شده بر اساس تاریخ)</h4>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">تعداد کل حساب‌های محدود شده: <strong>{{ total_restricted }}</strong></p>
+                    <small>بر اساس فایل: <code>restricted_profiles.json</code></small>
+                    
+                    {% if restricted_events %}
+                        <div class="table-responsive mt-3">
+                            <table class="table table-striped table-hover">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th scope="col">#</th>
+                                        <th scope="col">نام کاربری (Username)</th>
+                                        <th scope="col">تاریخ محدود شدن (Date)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for event in restricted_events %}
+                                    <tr>
+                                        <th>{{ forloop.counter }}</th>
+                                        <td dir="ltr">@{{ event.username }}</td>
+                                        <td dir="ltr">{{ event.date }}</td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+                    {% else %}
+                        <p class="mt-3">هیچ حساب محدود شده‌ای یافت نشد.</p>
+                    {% endif %}
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

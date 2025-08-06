@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "A  L  I . E  G  H  B  A  L  I"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1723671811054,
+      "content": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f\u00f0\u009f\u0098\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "A  L  I . E  G  H  B  A  L  I",
+      "timestamp_ms": 1723662543789,
+      "content": "\u00f0\u009f\u0098\u008d",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3434568224936899519"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "A  L  I . E  G  H  B  A  L  I",
+  "is_still_participant": true,
+  "thread_path": "inbox/alieghbali_429973558401595",
+  "magic_words": [
+    
+  ]
+}

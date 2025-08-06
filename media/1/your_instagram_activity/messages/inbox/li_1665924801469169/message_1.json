@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "@li"
+    },
+    {
+      "name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "@li",
+      "timestamp_ms": 1748688821577,
+      "content": "Liked a message",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c",
+      "timestamp_ms": 1748686468624,
+      "content": "\u00f0\u009f\u00a5\u00b0",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "@li"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "@li",
+      "timestamp_ms": 1748430274076,
+      "content": "\u00f0\u009f\u0098\u008d\u00f0\u009f\u0098\u008d\u00f0\u009f\u0098\u008d\u00f0\u009f\u0098\u008d\u00f0\u009f\u0098\u008d\u00d8\u00aa\u00d8\u00a8\u00d8\u00b1\u00db\u008c\u00d8\u00b2\u00db\u008c\u00d9\u0085",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3642381279979220746"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "@li",
+      "timestamp_ms": 1744234331542,
+      "content": "\u00f0\u009f\u0098\u0082",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3607198930409041793"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "@li",
+  "is_still_participant": true,
+  "thread_path": "inbox/li_1665924801469169",
+  "magic_words": [
+    
+  ]
+}

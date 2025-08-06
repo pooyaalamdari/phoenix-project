@@ -1,0 +1,103 @@
+{
+  "participants": [
+    {
+      "name": "Instagram User"
+    },
+    {
+      "name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Instagram User",
+      "timestamp_ms": 1748355488789,
+      "content": "\u00f0\u009f\u00ab\u00b6\u00f0\u009f\u008c\u00b9\u00da\u0086\u00d8\u00b4\u00d9\u0085\u00f0\u009f\u0099\u008f\u00f0\u009f\u0092\u00af",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c",
+      "timestamp_ms": 1748353554982,
+      "content": "\u00d8\u00b3\u00d9\u0084\u00d8\u00a7\u00d9\u0085 \u00d9\u0085\u00db\u008c\u00d8\u00b4\u00d9\u0087 \u00d8\u00a7\u00db\u008c\u00d9\u0086 \u00d9\u00be\u00db\u008c\u00d8\u00ac \u00d8\u00aa\u00d8\u00a8\u00d9\u0084\u00db\u008c\u00d8\u00ba \u00d8\u00b1\u00d9\u0088 \u00d9\u0087\u00d9\u0085 \u00d9\u0081\u00d8\u00a7\u00d9\u0084\u00d9\u0088\u00d9\u0088 \u00da\u00a9\u00d9\u0086\u00db\u008c\u00d9\u0086 \u00d9\u0085\u00d8\u00b1\u00d8\u00b3\u00db\u008c \u00f0\u009f\u00a5\u00b0\u00f0\u009f\u00a5\u00b0\u00f0\u009f\u00a5\u00b0\u00f0\u009f\u00a5\u00b0",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c",
+      "timestamp_ms": 1748353554480,
+      "content": "https://www.instagram.com/arazcars?igsh=MXhhZnpqeXdibTlseQ==",
+      "share": {
+        "link": "https://www.instagram.com/_u/babak_atigh_car",
+        "profile_share_username": "babak_atigh_car",
+        "profile_share_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d9\u0088 \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00d9\u008a\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00d9\u008a"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Instagram User",
+      "timestamp_ms": 1746336759799,
+      "content": "Instagram User sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DItifoKNidn/?id=3615697782854526823_11169575389",
+        "share_text": "\u00da\u00af\u00d9\u0088\u00d8\u00b2\u00d9\u0084 \u00d8\u00a8\u00db\u008c\u00d8\u00b1 \u00d8\u00b3\u00d8\u00a6\u00d9\u0088\u00da\u00af\u00db\u008c \u00d9\u0085\u00d8\u00ad\u00d8\u00a8\u00d8\u00aa \u00d8\u00b4\u00d8\u00b9\u00d8\u00b1\u00db\u008c \u00d8\u00aa\u00d9\u0082\u00d8\u00af\u00db\u008c\u00d9\u0085 \u00d8\u00a7\u00d9\u0088\u00d9\u0084\u00d8\u00b3\u00d9\u0088\u00d9\u0086 \u00da\u00af\u00d9\u0088\u00d8\u00b2\u00d9\u0084 \u00d8\u00a8\u00d8\u00a7\u00d8\u00ae\u00db\u008c\u00d8\u00b4\u00d9\u0084\u00d8\u00a7\u00d8\u00b1\u00db\u008c\u00d9\u0086\u00db\u008c\u00d8\u00b2\u00d8\u00a7  \u00db\u008c\u00d8\u00a6\u00d8\u00b1\u00db\u008c \u00d9\u0088\u00d8\u00a7\u00d8\u00b1 \u00d8\u00b9\u00d8\u00b2\u00db\u008c\u00d8\u00b2 \u00d8\u00af\u00d9\u0088\u00d8\u00b3\u00d8\u00aa\u00d9\u0088\u00d9\u0085 \u00d8\u00a7\u00d9\u0088\u00d8\u00b3\u00d8\u00aa\u00d8\u00a7\u00d8\u00af \u00d8\u00a7\u00d9\u0085\u00db\u008c\u00d9\u0086 \u00d8\u00b1\u00d8\u00b3\u00d9\u0088\u00d9\u0084\u00db\u008c \u00d8\u00af\u00d9\u0086 \u00d8\u00a8\u00d9\u0088 \u00da\u00af\u00d9\u0088\u00d8\u00b2\u00d9\u0084 \u00d8\u00b4\u00d8\u00b9\u00d8\u00b1\u00db\u008c  \u00d9\u0085\u00d9\u0088\u00d8\u00b3\u00db\u008c\u00d9\u0082\u00db\u008c \u00d8\u00b3\u00db\u008c\u00d9\u0084\u00d9\u0087 \u00d8\u00a2\u00d8\u00b1\u00d8\u00aa\u00db\u008c\u00d9\u0082 \u00da\u00af\u00d9\u0088\u00d8\u00b2\u00d9\u0084\u00d9\u0084\u00db\u008c\u00da\u00a9 \u00d9\u0088\u00d8\u00a6\u00d8\u00b1\u00db\u008c\u00d8\u00a8 \u00d8\u00aa\u00d8\u00b4\u00da\u00a9\u00d8\u00b1 \u00d8\u00a7\u00d8\u00a6\u00d8\u00af\u00d9\u0085 \u00db\u008c\u00d8\u00a7\u00d8\u00b4\u00d8\u00a7 \u00d9\u0082\u00d8\u00a7\u00d8\u00b1\u00d8\u00af\u00d8\u00a7\u00d8\u00b4 \u00f0\u009f\u00a6\u008b\u00f0\u009f\u0092\u009a\u00f0\u009f\u00a6\u008b",
+        "original_content_owner": "ashig_ali_mohammadi"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Instagram User",
+      "timestamp_ms": 1745734721295,
+      "content": "\u00f0\u009f\u0098\u008d",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3619522192082053669"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Instagram User",
+      "timestamp_ms": 1745734713419,
+      "content": "\u00f0\u009f\u0094\u00a5",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3619521998414281646"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Instagram User",
+      "timestamp_ms": 1745463800283,
+      "content": "\u00f0\u009f\u0098\u008d",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3617109285142683503"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Instagram User",
+      "timestamp_ms": 1737632474932,
+      "content": "\u00f0\u009f\u0091\u008f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c",
+          "timestamp": 1738072100
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3373550784194154092"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Instagram User",
+  "is_still_participant": true,
+  "thread_path": "inbox/instagramuser_1355516709167427",
+  "magic_words": [
+    
+  ]
+}

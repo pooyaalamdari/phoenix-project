@@ -1,0 +1,46 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد محتوا: تحلیل کامنت‌های ریلز</h2>
+        <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+        <hr>
+
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-header"><h4>پرتکرارترین کلمات کلیدی</h4></div>
+                        <div class="card-body">
+                            {% if top_words %}
+                                <ol>{% for word, count in top_words %}<li><strong>{{ word }}</strong> ({{ count }} بار)</li>{% endfor %}</ol>
+                            {% else %}<p>هیچ کلمه‌ای یافت نشد.</p>{% endif %}
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <div class="card-header"><h4>پرتکرارترین ایموجی‌ها</h4></div>
+                        <div class="card-body">
+                            {% if top_emojis %}
+                                <div style="font-size: 24px;">{% for emoji, count in top_emojis %}<span title="{{ count }} بار">{{ emoji }}</span>{% endfor %}</div>
+                            {% else %}<p>هیچ ایموجی یافت نشد.</p>{% endif %}
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-header"><h4>نقشه حرارتی زمان کامنت‌گذاری ریلز</h4></div>
+                        <div class="card-body">
+                            {% if result_image_url %}
+                                <img src="{{ result_image_url }}" alt="نقشه حرارتی کامنت‌های ریلز" style="max-width: 100%;">
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

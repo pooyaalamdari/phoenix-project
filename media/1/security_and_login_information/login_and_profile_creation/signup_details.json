@@ -1,0 +1,42 @@
+{
+  "account_history_registration_info": [
+    {
+      "title": "",
+      "media_map_data": {
+        
+      },
+      "string_map_data": {
+        "Username": {
+          "href": "",
+          "value": "pooyaalamdari",
+          "timestamp": 0
+        },
+        "IP Address": {
+          "href": "",
+          "value": "5.223.0.78",
+          "timestamp": 0
+        },
+        "Time": {
+          "href": "",
+          "value": "",
+          "timestamp": 1442936905
+        },
+        "Email": {
+          "href": "",
+          "value": "pooyaqobadi@gmail.com",
+          "timestamp": 0
+        },
+        "Phone Number": {
+          "href": "",
+          "value": "09365378084",
+          "timestamp": 0
+        },
+        "Device": {
+          "href": "",
+          "value": "hwG630-U10",
+          "timestamp": 0
+        }
+      }
+    }
+  ]
+}

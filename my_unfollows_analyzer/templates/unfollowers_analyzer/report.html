@@ -1,0 +1,46 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد ارتباطات: گزارش آنفالوهای شما</h2>
+        <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+        <hr>
+
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <div class="card">
+                <div class="card-header">
+                    <h4>لیست حساب‌هایی که شما اخیراً آنفالو کرده‌اید</h4>
+                </div>
+                <div class="card-body">
+                    <p class="card-text">تعداد کل حساب‌های آنفالو شده توسط شما: <strong>{{ total_unfollows }}</strong></p>
+                    <small>بر اساس فایل: <code>recently_unfollowed_profiles.json</code></small>
+
+                    {% if unfollow_events %}
+                        <table class="table table-striped mt-3">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>#</th>
+                                    <th>نام کاربری (Username)</th>
+                                    <th>تاریخ آنفالو (Date)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for event in unfollow_events %}
+                                <tr>
+                                    <th>{{ forloop.counter }}</th>
+                                    <td dir="ltr">@{{ event.username }}</td>
+                                    <td dir="ltr">{{ event.date }}</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    {% else %}
+                        <p class="mt-3">هیچ داده‌ای برای نمایش این گزارش یافت نشد.</p>
+                    {% endif %}
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

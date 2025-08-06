@@ -1,0 +1,16 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <h2>ورود به حساب کاربری</h2>
+    <p>برای ادامه، لطفاً وارد حساب خود شوید.</p>
+    
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">ورود</button>
+    </form>
+    
+    <p style="margin-top: 20px;">
+        <a href="{% url 'signup' %}">حساب کاربری ندارید؟ ثبت‌نام کنید</a>
+    </p>
+{% endblock %}

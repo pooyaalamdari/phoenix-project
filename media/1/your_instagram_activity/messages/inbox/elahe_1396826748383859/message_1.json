@@ -1,0 +1,59 @@
+{
+  "participants": [
+    {
+      "name": "Elahe"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1743108762276,
+      "content": "\u00d9\u0085\u00d8\u00b1\u00d8\u00b3\u00db\u008c \u00d8\u00a7\u00d8\u00b2\u00d8\u00aa \u00f0\u009f\u0098\u008d\n\u00d9\u0084\u00d8\u00b7\u00d9\u0081 \u00da\u00a9\u00d8\u00b1\u00d8\u00af\u00db\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Elahe",
+      "timestamp_ms": 1743108653006,
+      "content": "\u00d8\u00aa\u00d9\u0088\u00d9\u0084\u00d8\u00af\u00d8\u00aa \u00d9\u0085\u00d8\u00a8\u00d8\u00a7\u00d8\u00b1\u00da\u00a9",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3597727808995189680"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Elahe",
+      "timestamp_ms": 1723423382597,
+      "content": "\u00d9\u0085\u00d8\u00b1\u00d8\u00b3\u00db\u008c \u00d8\u00a2\u00d9\u0082\u00d8\u00a7 \u00d9\u00be\u00d9\u0088\u00db\u008c\u00d8\u00a7 \u00f0\u009f\u0098\u008a",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya",
+          "timestamp": 1723486032
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1723403743555,
+      "content": "\u00d8\u00aa\u00d8\u00a8\u00d8\u00b1\u00db\u008c\u00da\u00a9 \u00d9\u0085\u00db\u008c\u00da\u00af\u00d9\u0085 \u00d8\u00a7\u00d9\u0084\u00d9\u0087\u00d9\u0087 \u00d8\u00ae\u00d8\u00a7\u00d9\u0086\u00d9\u0088\u00d9\u0085",
+      "share": {
+        "link": "https://instagram.com/stories/elahsaeedi/3432476171717592663"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Elahe",
+  "is_still_participant": true,
+  "thread_path": "inbox/elahe_1396826748383859",
+  "magic_words": [
+    
+  ]
+}

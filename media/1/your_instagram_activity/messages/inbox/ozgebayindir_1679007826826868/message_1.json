@@ -1,0 +1,66 @@
+{
+  "participants": [
+    {
+      "name": "O\u00cc\u0088zge Bay\u00c4\u00b1nd\u00c4\u00b1r"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1747684690565,
+      "content": "G\u00c3\u00b6zel \u00f0\u009f\u0098\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1745611460519,
+      "content": "\u00c4\u00b0yi yolculuklar. Umar\u00c4\u00b1m \u00c4\u00b0ran\u00e2\u0080\u0099da g\u00c3\u00bczel vakit ge\u00c3\u00a7irdiniz. Yine bekleriz.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "O\u00cc\u0088zge Bay\u00c4\u00b1nd\u00c4\u00b1r",
+      "timestamp_ms": 1745611288911,
+      "content": "Merhaba, biz yar\u00c4\u00b1n d\u00c3\u00b6n\u00c3\u00bcyoruz. Ba\u00c5\u009fka zaman umar\u00c4\u00b1m\u00f0\u009f\u0099\u008f\u00f0\u009f\u0099\u008f\u00f0\u009f\u0098\u008a\u00f0\u009f\u00aa\u00b7",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1745610375995,
+      "content": "\u00f0\u009f\u0098\u008d\u00f0\u009f\u0099\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1745610371869,
+      "content": "Tebriz ve Culfa\u00e2\u0080\u0099da seni bekliyorum. L\u00c3\u00bctfen buyur gel.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1745610370015,
+      "content": "Marhaba",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "O\u00cc\u0088zge Bay\u00c4\u00b1nd\u00c4\u00b1r",
+  "is_still_participant": true,
+  "thread_path": "inbox/ozgebayindir_1679007826826868",
+  "magic_words": [
+    
+  ]
+}

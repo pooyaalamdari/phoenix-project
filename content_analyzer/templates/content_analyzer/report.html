@@ -1,0 +1,29 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <h2>داشبورد محتوا: تحلیل استوری‌های شما</h2>
+    <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+    <hr>
+    
+    {% if error %}
+        <p style="color: red;"><strong>خطا:</strong> {{ error }}</p>
+    {% else %}
+        <div style="border: 1px solid #ccc; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <h3>آمار کلی استوری‌ها</h3>
+            <small>بر اساس فایل: <code>stories.json</code></small>
+            <ul>
+                <li>تعداد کل استوری‌ها در این بازه: <strong><span dir="ltr">{{ stats.total_stories }}</span></strong></li>
+                <li>تاریخ اولین استوری: <strong><span dir="ltr">{{ stats.first_story_date }}</span></strong></li>
+                <li>تاریخ آخرین استوری: <strong><span dir="ltr">{{ stats.last_story_date }}</span></strong></li>
+                <li>تعداد استوری‌های ارسال شده از فیسبوک: <strong><span dir="ltr">{{ stats.fb_cross_post_count }}</span></strong></li>
+                </ul>
+        </div>
+
+        <div>
+            <h3>نقشه حرارتی زمان ارسال استوری توسط شما</h3>
+            {% if result_image_url %}
+                <img src="{{ result_image_url }}" alt="نقشه حرارتی ارسال استوری" style="max-width: 100%;">
+            {% endif %}
+        </div>
+    {% endif %}
+{% endblock %}

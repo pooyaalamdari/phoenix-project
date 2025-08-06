@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "\u00d8\u00b1\u00d9\u0088\u00d8\u00b3\u00db\u008c\u00d8\u00b3\u00e2\u0080\u008c\u00d8\u00aa\u00db\u008c\u00da\u00a9\u00d8\u00a7"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00d8\u00b1\u00d9\u0088\u00d8\u00b3\u00db\u008c\u00d8\u00b3\u00e2\u0080\u008c\u00d8\u00aa\u00db\u008c\u00da\u00a9\u00d8\u00a7",
+      "timestamp_ms": 1733580036188,
+      "content": "Roblox- rise of nations",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya",
+          "timestamp": 1733591205
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00d8\u00b1\u00d9\u0088\u00d8\u00b3\u00db\u008c\u00d8\u00b3\u00e2\u0080\u008c\u00d8\u00aa\u00db\u008c\u00da\u00a9\u00d8\u00a7",
+      "timestamp_ms": 1733580033263,
+      "content": "\u00ce\u0088\u00ce\u00ba\u00ce\u00b1\u00ce\u00bd\u00ce\u00b5 like \u00cf\u0083\u00ce\u00b5 \u00ce\u00ad\u00ce\u00bd\u00ce\u00b1 \u00ce\u00bc\u00ce\u00ae\u00ce\u00bd\u00cf\u0085\u00ce\u00bc\u00ce\u00b1",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1733578481155,
+      "content": "\u00d8\u00a7\u00d8\u00b3\u00d9\u0085 \u00d8\u00a8\u00d8\u00a7\u00d8\u00b2\u00db\u008c \u00da\u0086\u00db\u008c \u00d9\u0087\u00d8\u00b3\u00d8\u00aa\u00d8\u009f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "\u00d8\u00b1\u00d9\u0088\u00d8\u00b3\u00db\u008c\u00d8\u00b3\u00e2\u0080\u008c\u00d8\u00aa\u00db\u008c\u00da\u00a9\u00d8\u00a7",
+          "timestamp": 1733580033
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e2\u0080\u008e\u00d8\u00b1\u00d9\u0088\u00d8\u00b3\u00db\u008c\u00d8\u00b3\u00e2\u0080\u008c\u00d8\u00aa\u00db\u008c\u00da\u00a9\u00d8\u00a7\u00e2\u0080\u008e",
+  "is_still_participant": true,
+  "thread_path": "inbox/rwsystyka_1579398900115035",
+  "magic_words": [
+    
+  ]
+}

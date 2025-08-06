@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "Peyman_abasi"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1743147050921,
+      "content": "\u00e2\u009d\u00a4",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Peyman_abasi",
+      "timestamp_ms": 1743141752281,
+      "content": "\u00f0\u009f\u0098\u008d",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3597727808995189680"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Peyman_abasi",
+  "is_still_participant": true,
+  "thread_path": "inbox/peyman_abasi_1685796966154176",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,41 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <h2>داشبورد استراتژیک و بازار</h2>
+    <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+    <hr>
+
+    {% for error in errors %}
+        <p style="color: red;"><strong>خطا:</strong> {{ error }}</p>
+    {% endfor %}
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+        <div>
+            <h3>پروفایل‌های پرتکرار در جستجو (رقبا و همکاران)</h3>
+            <small>بر اساس فایل: <code>profile_searches.json</code></small>
+            {% if top_profiles %}
+                <ol>
+                {% for profile, count in top_profiles %}
+                    <li><strong>{{ profile }}</strong> ({{ count }} بار جستجو)</li>
+                {% endfor %}
+                </ol>
+            {% else %}
+                <p>داده‌ای برای این تحلیل یافت نشد.</p>
+            {% endif %}
+        </div>
+
+        <div>
+            <h3>هشتگ‌های پرتکرار در جستجو (روندها و موضوعات بازار)</h3>
+            <small>بر اساس فایل: <code>tag_searches.json</code></small>
+            {% if top_hashtags %}
+                <ol>
+                {% for hashtag, count in top_hashtags %}
+                    <li><strong>{{ hashtag }}</strong> ({{ count }} بار جستجو)</li>
+                {% endfor %}
+                </ol>
+            {% else %}
+                <p>داده‌ای برای این تحلیل یافت نشد.</p>
+            {% endif %}
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,57 @@
+{
+  "participants": [
+    {
+      "name": "mahmoudzadeh.aras"
+    },
+    {
+      "name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c",
+      "timestamp_ms": 1748345992638,
+      "content": "https://www.instagram.com/arazcars?igsh=MXhhZnpqeXdibTlseQ==",
+      "share": {
+        "link": "https://www.instagram.com/_u/babak_atigh_car",
+        "profile_share_username": "babak_atigh_car",
+        "profile_share_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d9\u0088 \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00d9\u008a\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00d9\u008a"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mahmoudzadeh.aras",
+      "timestamp_ms": 1747191298179,
+      "content": "\u00f0\u009f\u0091\u008f",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3631809270132169486"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mahmoudzadeh.aras",
+      "timestamp_ms": 1745135338268,
+      "content": "\u00f0\u009f\u0091\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "mahmoudzadeh.aras",
+      "timestamp_ms": 1745070658274,
+      "content": "\u00f0\u009f\u0091\u008f",
+      "share": {
+        "link": "https://instagram.com/stories/babak_atigh_gallery/3614173691244647954"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "mahmoudzadeh.aras",
+  "is_still_participant": true,
+  "thread_path": "inbox/mahmoudzadeharas_18031148408648067",
+  "magic_words": [
+    
+  ]
+}

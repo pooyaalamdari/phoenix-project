@@ -1,0 +1,34 @@
+{
+  "participants": [
+    {
+      "name": "Morteza Hassanpor"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Morteza Hassanpor",
+      "timestamp_ms": 1738671069639,
+      "content": "\u00f0\u009f\u0091\u008f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya"
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3559991137726353012"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Morteza Hassanpor",
+  "is_still_participant": true,
+  "thread_path": "inbox/mortezahassanpor_416897959702398",
+  "magic_words": [
+    
+  ]
+}

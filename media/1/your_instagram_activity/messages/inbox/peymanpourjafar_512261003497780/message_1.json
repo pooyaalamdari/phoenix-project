@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Peyman Pourjafar"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1748166710438,
+      "content": "\u00d9\u0085\u00d9\u0086 \u00d8\u00aa\u00d8\u00a7 \u00d8\u00ad\u00d8\u00af\u00d9\u0088\u00d8\u00af\u00db\u008c \u00d8\u00a8\u00d9\u0084\u00d8\u00af\u00d9\u0085 \u00d8\u008c \u00d9\u0088 \u00d8\u00ad\u00d9\u0082\u00db\u008c\u00d9\u0082\u00d8\u00aa\u00d8\u00a7 \u00d8\u00af\u00d9\u0086\u00d8\u00a8\u00d8\u00a7\u00d9\u0084 \u00da\u00a9\u00d8\u00a7\u00d8\u00b1 \u00d9\u0085\u00db\u008c\u00e2\u0080\u008c\u00da\u00af\u00d8\u00b1\u00d8\u00af\u00d9\u0085 \u00d8\u00aa\u00d9\u0088 \u00d8\u00a7\u00db\u008c\u00d9\u0086 \u00d8\u00b2\u00d9\u0085\u00db\u008c\u00d9\u0086\u00d9\u0087 :)",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1748166684626,
+      "content": "\u00d8\u00b4\u00d9\u0085\u00d8\u00a7 \u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00aa\u00d9\u0088\u00d9\u0086 \u00db\u008c\u00d8\u00a7 \u00d8\u00a7\u00d8\u00ad\u00db\u008c\u00d8\u00a7\u00d9\u0086\u00d8\u00a7 \u00d8\u00a7\u00d8\u00b2 \u00d8\u00af\u00d9\u0088\u00d8\u00b3\u00d8\u00aa\u00d8\u00a7\u00d9\u0086\u00d8\u00aa\u00d9\u0088\u00d9\u0086 \u00da\u00a9\u00d8\u00b3\u00db\u008c \u00d9\u0087\u00d8\u00b3\u00d8\u00aa\u00d9\u0086 \u00da\u00a9\u00d9\u0087 \u00d8\u00af\u00db\u008c\u00d8\u00aa\u00d8\u00a7\u00d8\u00a2\u00d9\u0086\u00d8\u00a7\u00d9\u0084\u00db\u008c\u00d8\u00b2 \u00da\u00a9\u00d8\u00a7\u00d8\u00b1 \u00d8\u00a8\u00da\u00a9\u00d9\u0086\u00d9\u0086\u00d8\u009f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1748166653338,
+      "content": "\u00d8\u00ae\u00d9\u0088\u00d8\u00a8 \u00d9\u0087\u00d8\u00b3\u00d8\u00aa\u00db\u008c\u00d9\u0086\u00d8\u009f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1748166648427,
+      "content": "\u00d8\u00b3\u00d9\u0084\u00d8\u00a7\u00d9\u0085 \u00d9\u0088 \u00d8\u00b9\u00d8\u00b1\u00d8\u00b6 \u00d8\u00a7\u00d8\u00af\u00d8\u00a8 \u00d8\u00ae\u00d8\u00af\u00d9\u0085\u00d8\u00aa \u00d8\u00b4\u00d9\u0085\u00d8\u00a7",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Peyman Pourjafar",
+  "is_still_participant": true,
+  "thread_path": "inbox/peymanpourjafar_512261003497780",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "devices_devices": [
+    {
+      "title": "",
+      "media_map_data": {
+        
+      },
+      "string_map_data": {
+        "Last Login": {
+          "href": "",
+          "value": "",
+          "timestamp": 1733859855
+        },
+        "User Agent": {
+          "href": "",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 OPR/114.0.0.0",
+          "timestamp": 0
+        }
+      }
+    },
+    {
+      "title": "",
+      "media_map_data": {
+        
+      },
+      "string_map_data": {
+        "Last Login": {
+          "href": "",
+          "value": "",
+          "timestamp": 1728036160
+        },
+        "User Agent": {
+          "href": "",
+          "value": "Instagram 318.0.7.22.109 (iPad7,5; iPadOS 15_1; en_AF@calendar=gregorian; en; scale=2.00; 750x1334; 565151867) AppleWebKit/420+",
+          "timestamp": 0
+        }
+      }
+    }
+  ]
+}

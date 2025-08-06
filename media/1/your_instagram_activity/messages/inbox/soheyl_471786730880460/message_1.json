@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "S O H E Y L"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "S O H E Y L",
+      "timestamp_ms": 1731604071826,
+      "content": "\u00ce\u0088\u00ce\u00ba\u00ce\u00b1\u00ce\u00bd\u00ce\u00b5 like \u00cf\u0083\u00ce\u00b5 \u00ce\u00ad\u00ce\u00bd\u00ce\u00b1 \u00ce\u00bc\u00ce\u00ae\u00ce\u00bd\u00cf\u0085\u00ce\u00bc\u00ce\u00b1",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1731593600766,
+      "content": "\u00d9\u0086\u00d9\u0087 \u00d8\u00a8\u00d8\u00a7\u00d8\u00a8\u00d8\u00a7 \u00d9\u0081\u00d9\u0082\u00d8\u00b7 \u00d8\u00b9\u00da\u00a9\u00d8\u00b3 \u00da\u00af\u00d8\u00b1\u00d9\u0081\u00d8\u00aa\u00d9\u0085\u00f0\u009f\u0098\u0082",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "S O H E Y L",
+          "timestamp": 1731604071
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "S O H E Y L",
+      "timestamp_ms": 1731592318278,
+      "content": "\u00d8\u00b2\u00d8\u00af\u00db\u008c \u00d8\u00aa\u00d9\u0088 \u00da\u00a9\u00d8\u00a7\u00d8\u00b1 \u00d8\u00aa\u00d9\u0088\u00d9\u0084\u00db\u008c\u00d8\u00af \u00d8\u00b2\u00d8\u00b9\u00d9\u0081\u00d8\u00b1\u00d8\u00a7\u00d9\u0086\u00d8\u009f",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3501052323759267326"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "S O H E Y L",
+  "is_still_participant": true,
+  "thread_path": "inbox/soheyl_471786730880460",
+  "magic_words": [
+    
+  ]
+}

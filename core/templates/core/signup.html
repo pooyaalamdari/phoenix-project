@@ -1,0 +1,16 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <h2>ایجاد حساب کاربری جدید</h2>
+    <p>برای استفاده از تحلیلگر، لطفاً یک حساب کاربری بسازید.</p>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">ثبت‌نام</button>
+    </form>
+    
+    <p style="margin-top: 20px;">
+        <a href="{% url 'login' %}">قبلاً ثبت‌نام کرده‌اید؟ وارد شوید</a>
+    </p>
+{% endblock %}

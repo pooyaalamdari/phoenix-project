@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "T\u00cc\u00b4i\u00cc\u00b4n\u00cc\u00b4a\u00cc\u00b4"
+    },
+    {
+      "name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "T\u00cc\u00b4i\u00cc\u00b4n\u00cc\u00b4a\u00cc\u00b4",
+      "timestamp_ms": 1748943502558,
+      "content": "\u00d8\u00ac\u00d8\u00b3\u00d8\u00af\u00d8\u00b4\u00d9\u0088\u00d9\u0086 \u00d9\u00be\u00db\u008c\u00d8\u00af\u00d8\u00a7 \u00d8\u00b4\u00d8\u00af\u00d9\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "T\u00cc\u00b4i\u00cc\u00b4n\u00cc\u00b4a\u00cc\u00b4",
+  "is_still_participant": true,
+  "thread_path": "inbox/tina_17888782173262277",
+  "magic_words": [
+    
+  ]
+}

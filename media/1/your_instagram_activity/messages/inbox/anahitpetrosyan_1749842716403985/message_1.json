@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "\u00d4\u00b1\u00d5\u00b6\u00d5\u00a1\u00d5\u00b0\u00d5\u00ab\u00d5\u00bf \u00d5\u008a\u00d5\u00a5\u00d5\u00bf\u00d6\u0080\u00d5\u00b8\u00d5\u00bd\u00d5\u00b5\u00d5\u00a1\u00d5\u00b6"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1751381212474,
+      "content": "I love Armenia. I really want to come to Yerevan :)))",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00d4\u00b1\u00d5\u00b6\u00d5\u00a1\u00d5\u00b0\u00d5\u00ab\u00d5\u00bf \u00d5\u008a\u00d5\u00a5\u00d5\u00bf\u00d6\u0080\u00d5\u00b8\u00d5\u00bd\u00d5\u00b5\u00d5\u00a1\u00d5\u00b6",
+  "is_still_participant": true,
+  "thread_path": "inbox/anahitpetrosyan_1749842716403985",
+  "magic_words": [
+    
+  ]
+}

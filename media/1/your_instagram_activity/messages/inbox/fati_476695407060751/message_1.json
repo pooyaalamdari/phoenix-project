@@ -1,0 +1,67 @@
+{
+  "participants": [
+    {
+      "name": "fati\u00f0\u009f\u008c\u0099"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1752249765397,
+      "content": "\u00d8\u00af\u00d8\u00b3\u00d8\u00aa\u00d8\u00aa \u00d8\u00af\u00d8\u00b1\u00d8\u00af \u00d9\u0086\u00da\u00a9\u00d9\u0086\u00d9\u0087",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1752249761842,
+      "content": "\u00d9\u00be\u00db\u008c\u00d8\u00a7\u00d9\u0085 \u00d9\u0085\u00db\u008c\u00d8\u00af\u00d9\u0085 \u00d8\u00a8\u00d9\u0087\u00d8\u00aa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1752249755056,
+      "content": "\u00d8\u00b3\u00d9\u0084\u00d8\u00a7\u00d9\u0085 \u00d9\u0081\u00d8\u00a7\u00d8\u00b7\u00d9\u0085\u00d9\u0087 \u00d8\u00ac\u00d8\u00a7\u00d9\u0086",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fati\u00f0\u009f\u008c\u0099",
+      "timestamp_ms": 1752237831651,
+      "content": "\u00d8\u00a7\u00d9\u0084\u00d8\u00a7\u00d9\u0086 \u00d8\u00af\u00db\u008c\u00da\u00af\u00d9\u0087 \u00d9\u0086\u00d9\u0085\u00db\u008c\u00d8\u00aa\u00d9\u0088\u00d9\u0086\u00d9\u0085 \u00d9\u00be\u00db\u008c\u00d8\u00af\u00d8\u00a7\u00d8\u00aa \u00da\u00a9\u00d9\u0086\u00d9\u0085\u00db\u00b0\u00f0\u009f\u0098\u0090",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fati\u00f0\u009f\u008c\u0099",
+      "timestamp_ms": 1752237823388,
+      "content": "\u00d9\u0086\u00d8\u00aa\u00d9\u0085 \u00d8\u00b6\u00d8\u00b9\u00db\u008c\u00d9\u0081 \u00d8\u00a8\u00d9\u0088\u00d8\u00af \u00d9\u0086\u00d8\u00aa\u00d9\u0088\u00d9\u0086\u00d8\u00b3\u00d8\u00aa\u00d9\u0085",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fati\u00f0\u009f\u008c\u0099",
+      "timestamp_ms": 1752237815821,
+      "content": "\u00d9\u0085\u00d9\u0086 \u00d8\u00a7\u00d9\u0088\u00d9\u0086 \u00d8\u00b4\u00d8\u00a8 \u00d8\u00a7\u00d9\u0088\u00d9\u0085\u00d8\u00af\u00d9\u0085 \u00d9\u00be\u00db\u008c\u00d9\u0088\u00db\u008c \u00d9\u0088 \u00d8\u00a8\u00d8\u00a7\u00d8\u00b2 \u00da\u00a9\u00d8\u00b1\u00d8\u00af\u00d9\u0085 \u00d9\u0081\u00db\u008c\u00d9\u0084\u00d9\u0085 \u00d8\u00a8\u00d9\u0081\u00d8\u00b2\u00d8\u00b3\u00d8\u00aa\u00d9\u0085",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fati\u00f0\u009f\u008c\u0099",
+      "timestamp_ms": 1752237800663,
+      "content": "\u00d8\u00b3\u00d9\u0084\u00d8\u00a7\u00d9\u0085 \u00d9\u00be\u00d8\u00b3\u00d8\u00b1 \u00d8\u00b9\u00d9\u0085\u00d9\u0088 \u00d9\u0086\u00d8\u00ac\u00d8\u00b3\u00d9\u0086",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "fati\u00f0\u009f\u008c\u0099",
+  "is_still_participant": true,
+  "thread_path": "inbox/fati_476695407060751",
+  "magic_words": [
+    
+  ]
+}

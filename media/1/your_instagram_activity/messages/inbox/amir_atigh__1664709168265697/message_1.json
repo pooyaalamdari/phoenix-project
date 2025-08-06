@@ -1,0 +1,37 @@
+{
+  "participants": [
+    {
+      "name": "amir_atigh_"
+    },
+    {
+      "name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00d8\u00a2\u00da\u00af\u00d9\u0087\u00db\u008c \u00d8\u00ae\u00d8\u00b1\u00db\u008c\u00d8\u00af \u00d9\u0088 \u00d9\u0081\u00d8\u00b1\u00d9\u0088\u00d8\u00b4 |\u00d8\u00ae\u00d9\u0088\u00d8\u00af\u00d8\u00b1\u00d9\u0088| \u00d8\u00a2\u00d8\u00b0\u00d8\u00b1\u00d8\u00a8\u00d8\u00a7\u00db\u008c\u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00b4\u00d8\u00b1\u00d9\u0082\u00db\u008c",
+      "timestamp_ms": 1753542529303,
+      "audio_files": [
+        {
+          "uri": "your_instagram_activity/messages/inbox/amir_atigh__1664709168265697/audio/audioclip17535425200009520_1070307888079057.mp4",
+          "creation_timestamp": 1753542520
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "amir_atigh_",
+      "timestamp_ms": 1753542382607,
+      "content": "\u00d8\u00a8\u00d9\u0088\u00d9\u0086\u00d8\u00a7 \u00d9\u0086\u00d9\u0085\u00d9\u0086\u00d9\u0087 \u00d9\u0086\u00db\u008c\u00d8\u00b1\u00d9\u0088 \u00d8\u00a7\u00d8\u00b3\u00d8\u00aa\u00db\u008c\u00db\u008c\u00d8\u00b1\u00d8\u009f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "amir_atigh_",
+  "is_still_participant": true,
+  "thread_path": "inbox/amir_atigh__1664709168265697",
+  "magic_words": [
+    
+  ]
+}

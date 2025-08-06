@@ -1,0 +1,94 @@
+{
+  "participants": [
+    {
+      "name": "Shivam Dhawan"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1739897970133,
+      "content": "And honestly Iliya can manage discord servers !",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1739880891243,
+      "content": "Thanks a lot",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Shivam Dhawan",
+      "timestamp_ms": 1739880153132,
+      "content": "Ok, let me introduce you to my work team. We are building new AI systems",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1739879909209,
+      "content": "Hi dear shivam! How are you ? \nDo you have any job for me? I can work with AI tools for any purpose \u00f0\u009f\u0098\u0081\nIf you need help\nI'm here",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1734510130121,
+      "content": "I wish the best for you \u00f0\u009f\u0098\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Shivam Dhawan",
+      "timestamp_ms": 1734491091622,
+      "content": "Many changes",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Shivam Dhawan",
+      "timestamp_ms": 1734491084990,
+      "content": "How are you? Planning for next year.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Shivam Dhawan",
+      "timestamp_ms": 1734491048695,
+      "content": "Hello Pooya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1734450723015,
+      "content": "Do u have any work for me?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1734413086980,
+      "content": "Hi dear shivam",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Shivam Dhawan",
+  "is_still_participant": true,
+  "thread_path": "inbox/shivamdhawan_548345963220339",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Ali Salemi"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1751913510527,
+      "content": "\u00d8\u00b3\u00db\u008c\u00d9\u0087 \u00d9\u0085\u00d8\u00a7\u00d8\u00b1 \u00da\u0086\u00db\u008c \u00d9\u00be\u00d8\u00b3\u00d8\u009f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ali Salemi",
+  "is_still_participant": true,
+  "thread_path": "inbox/alisalemi_1752861036115166",
+  "magic_words": [
+    
+  ]
+}

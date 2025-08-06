@@ -1,0 +1,13 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <h2>نتیجه تحلیل لایک استوری‌ها</h2>
+    <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+    <hr>
+    {% if result_image_url %}
+        <h3>نقشه حرارتی فعالیت بر اساس لایک استوری‌ها</h3>
+        <img src="{{ result_image_url }}" alt="نقشه حرارتی" style="max-width: 100%;">
+    {% elif error %}
+        <p style="color: red;"><strong>خطا:</strong> {{ error }}</p>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,95 @@
+{
+  "participants": [
+    {
+      "name": "Meta AI"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Meta AI",
+      "timestamp_ms": 1726253228361,
+      "content": "Here's what I found on Instagram.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1726253228156,
+      "content": "Can you find an instagram reel containing this word : pretty",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Meta AI",
+      "timestamp_ms": 1726253122808,
+      "content": "Here's what I found on Instagram.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1726253122590,
+      "content": "Can you find instagram reels with special words?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Meta AI",
+      "timestamp_ms": 1726253032672,
+      "content": "Here's what I found on Instagram.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1726253032470,
+      "content": "Can you find instagram reels with special words?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Meta AI",
+      "timestamp_ms": 1726252872740,
+      "content": "I'd be happy to help you improve your English skills. Here are some ways I can assist:\n\n1. *Conversation practice*: We can have a conversation, and I can correct any grammar or vocabulary mistakes you make.\n2. *Grammar explanations*: If you have specific questions about grammar rules or need clarification, I'm here to help.\n3. *Vocabulary building*: I can suggest words, phrases, and idioms to learn, and provide examples of how to use them.\n4. *Reading comprehension*: I can provide you with reading materials and ask questions to test your understanding.\n5. *Writing feedback*: If you write a short essay or paragraph, I can give you feedback on grammar, syntax, and clarity.\n6. *English language exercises*: I can offer exercises and quizzes to help you practice specific skills, like verb tenses or sentence structure.\n7. *Pronunciation guidance*: I can provide tips and resources to help you improve your pronunciation.\n\nLet me know which areas you'd like to focus on, and we can get started!",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1726252872531,
+      "content": "Can you help me to improve my english ability?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Meta AI",
+      "timestamp_ms": 1726252848606,
+      "content": "I'm Meta AI, your friendly AI assistant! I can help you with any questions or tasks you have. I can:\n\n- Answer questions on a wide range of topics\n- Generate text and writing suggestions\n- Translate text between languages\n- Offer conversational responses and chat\n- Provide definitions and explanations\n- Give you news updates and more!\n\nWhat can I help you with today?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1726252848312,
+      "content": "what is this?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Meta AI",
+      "timestamp_ms": 1726252848087,
+      "content": "My name is Meta AI. Think of me like an assistant who's here to help you learn, plan, and connect. What can I help you with today?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Meta AI",
+  "is_still_participant": true,
+  "thread_path": "inbox/metaai_1511826046872321",
+  "magic_words": [
+    
+  ]
+}

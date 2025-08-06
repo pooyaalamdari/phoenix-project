@@ -1,0 +1,48 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <h2>نتیجه تحلیل جامع کامنت‌ها</h2>
+    <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+    <hr>
+    
+    {% if error %}
+        <p style="color: red;"><strong>خطا:</strong> {{ error }}</p>
+    {% else %}
+        <div style="display: grid; grid-template-columns: 1fr; gap: 30px;">
+            {% if result_image_url %}
+            <div>
+                <h3>نقشه حرارتی فعالیت بر اساس کامنت‌ها</h3>
+                <img src="{{ result_image_url }}" alt="نقشه حرارتی کامنت‌ها" style="max-width: 100%;">
+            </div>
+            {% endif %}
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div>
+                    <h3>پرتکرارترین ایموجی‌ها</h3>
+                    {% if top_emojis %}
+                        <div style="font-size: 24px; direction: ltr;">
+                        {% for emoji, count in top_emojis %}
+                            <span title="{{ count }} بار تکرار">{{ emoji }}</span>
+                        {% endfor %}
+                        </div>
+                    {% else %}
+                        <p>هیچ ایموجی برای نمایش یافت نشد.</p>
+                    {% endif %}
+                </div>
+
+                <div>
+                    <h3>پرتکرارترین کلمات</h3>
+                    {% if top_words %}
+                        <ol>
+                            {% for word, count in top_words %}
+                                <li><strong>{{ word }}</strong> ({{ count }} بار تکرار)</li>
+                            {% endfor %}
+                        </ol>
+                    {% else %}
+                        <p>هیچ کلمه قابل تحلیلی در کامنت‌ها یافت نشد.</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    {% endif %}
+{% endblock %}

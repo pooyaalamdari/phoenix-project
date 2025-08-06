@@ -1,0 +1,81 @@
+{
+  "participants": [
+    {
+      "name": "sharareh"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "sharareh",
+      "timestamp_ms": 1746896356012,
+      "content": "\u00f0\u009f\u0098\u008d",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya"
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3629507770416617557"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sharareh",
+      "timestamp_ms": 1745818578999,
+      "content": "\u00f0\u009f\u0091\u008f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya"
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3620258545224785502"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sharareh",
+      "timestamp_ms": 1723658726223,
+      "content": "\u00ce\u0088\u00ce\u00ba\u00ce\u00b1\u00ce\u00bd\u00ce\u00b5 like \u00cf\u0083\u00ce\u00b5 \u00ce\u00ad\u00ce\u00bd\u00ce\u00b1 \u00ce\u00bc\u00ce\u00ae\u00ce\u00bd\u00cf\u0085\u00ce\u00bc\u00ce\u00b1",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1723657635707,
+      "content": "\u00f0\u009f\u0098\u008d\u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "sharareh",
+          "timestamp": 1723658726
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sharareh",
+      "timestamp_ms": 1723657444669,
+      "content": "\u00f0\u009f\u0091\u008f",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3434568224936899519"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sharareh",
+  "is_still_participant": true,
+  "thread_path": "inbox/sharareh_1457115619013990",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,38 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<div class="container mt-4">
+    <h2 class="mb-3">داشبورد محتوا: تحلیل پست‌های شما</h2>
+    <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+    <hr>
+    
+    {% if error %}
+        <div class="alert alert-danger">{{ error }}</div>
+    {% else %}
+        <div class="card mb-4">
+            <div class="card-header">
+                <h4>آمار کلی پست‌ها</h4>
+            </div>
+            <div class="card-body">
+                <small>بر اساس فایل: <code>posts_1.json</code></small>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">تعداد کل پست‌ها در این بازه: <strong>{{ stats.total_posts }}</strong></li>
+                    <li class="list-group-item">تاریخ اولین پست: <strong><span dir="ltr">{{ stats.first_post_date }}</span></strong></li>
+                    <li class="list-group-item">تاریخ آخرین پست: <strong><span dir="ltr">{{ stats.last_post_date }}</span></strong></li>
+                    <li class="list-group-item">تعداد پست‌های ارسال شده از فیسبوک: <strong>{{ stats.fb_cross_post_count }}</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h4>نقشه حرارتی زمان ارسال پست توسط شما</h4>
+            </div>
+            <div class="card-body">
+                {% if result_image_url %}
+                    <img src="{{ result_image_url }}" alt="نقشه حرارتی ارسال پست" style="max-width: 100%;">
+                {% endif %}
+            </div>
+        </div>
+    {% endif %}
+</div>
+{% endblock %}

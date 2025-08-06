@@ -1,0 +1,48 @@
+{
+  "participants": [
+    {
+      "name": "sarah"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "sarah",
+      "timestamp_ms": 1745834729902,
+      "content": "\u00ce\u0088\u00ce\u00ba\u00ce\u00b1\u00ce\u00bd\u00ce\u00b5 like \u00cf\u0083\u00ce\u00b5 \u00ce\u00ad\u00ce\u00bd\u00ce\u00b1 \u00ce\u00bc\u00ce\u00ae\u00ce\u00bd\u00cf\u0085\u00ce\u00bc\u00ce\u00b1",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1745820674958,
+      "content": "\u00f0\u009f\u0098\u0082\u00f0\u009f\u00a4\u00a6 \u00d9\u0088\u00d8\u00a7\u00d9\u0084\u00d8\u00a7\u00d9\u0087",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "sarah"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sarah",
+      "timestamp_ms": 1745819106003,
+      "content": "\u00f0\u009f\u0098\u0082",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3620258545224785502"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sarah",
+  "is_still_participant": true,
+  "thread_path": "inbox/sarah_531443704923832",
+  "magic_words": [
+    
+  ]
+}

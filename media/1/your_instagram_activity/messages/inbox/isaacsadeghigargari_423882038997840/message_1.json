@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "Isaac Sadeghi Gargari"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1743147061667,
+      "content": "\u00e2\u009d\u00a4\u00ef\u00b8\u008f\u00f0\u009f\u0098\u008d",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Isaac Sadeghi Gargari",
+      "timestamp_ms": 1743140492511,
+      "content": "\u00f0\u009f\u008c\u00b9\u00f0\u009f\u0092\u0096\u00f0\u009f\u0092\u0096",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3597727808995189680"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Isaac Sadeghi Gargari",
+  "is_still_participant": true,
+  "thread_path": "inbox/isaacsadeghigargari_423882038997840",
+  "magic_words": [
+    
+  ]
+}

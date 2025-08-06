@@ -1,0 +1,218 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="px-4 py-3 my-3 text-center">
+        <h1 class="display-5 fw-bold">داشبورد اصلی تحلیلگر ققنوس</h1>
+        <div class="col-lg-8 mx-auto">
+            {% if request.session.upload_dir %}
+                <p class="lead mb-4">فایل شما با موفقیت آپلود و آماده تحلیل است. لطفاً تحلیل مورد نظر خود را از کارت‌های زیر انتخاب کنید.</p>
+                <a href="{% url 'upload' %}" class="btn btn-outline-secondary btn-lg px-4">آپلود یک فایل جدید</a>
+            {% else %}
+                <p class="lead mb-4">برای شروع سفر خود در دنیای داده‌های اینستاگرام، لطفاً فایل ZIP خود را بارگذاری کنید.</p>
+                <a href="{% url 'upload' %}" class="btn btn-primary btn-lg px-4 gap-3">رفتن به صفحه آپلود</a>
+            {% endif %}
+        </div>
+    </div>
+
+    {% if request.session.upload_dir %}
+    <div class="container">
+        <h3 class="border-bottom pb-2 mb-3">داشبوردهای تحلیل مخاطبان</h3>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+                <a href="{% url 'story_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-heart-fill fs-1 text-danger"></i><h5 class="card-title mt-3">تحلیل لایک استوری‌ها</h5>
+                    <p class="card-text text-muted">مشاهده نقشه حرارتی از زمان اوج فعالیت مخاطبان.</p>
+                </div></div></a>
+            </div>
+            <div class="col">
+                <a href="{% url 'ghost_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-person-fill-slash fs-1 text-secondary"></i><h5 class="card-title mt-3">تحلیل مخاطبان خاموش</h5>
+                    <p class="card-text text-muted">شناسایی دنبال‌کنندگانی که با استوری‌ها تعامل ندارند.</p>
+                </div></div></a>
+            </div>
+             <div class="col">
+                <a href="{% url 'connections_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-link-45deg fs-1 text-info"></i><h5 class="card-title mt-3">تحلیل ارتباطات (فالو بک)</h5>
+                    <p class="card-text text-muted">بررسی حساب‌هایی که شما را فالو بک نکرده‌اند.</p>
+                </div></div></a>
+            </div>
+        </div>
+
+        <h3 class="border-bottom pb-2 mb-3 mt-5">داشبوردهای محتوا و تعامل</h3>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+                <a href="{% url 'comments_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-chat-dots-fill fs-1 text-primary"></i><h5 class="card-title mt-3">تحلیل کامنت‌های پست</h5>
+                    <p class="card-text text-muted">بررسی زمان، کلمات کلیدی و ایموجی‌ها در کامنت‌ها.</p>
+                </div></div></a>
+            </div>
+            <div class="col">
+                <a href="{% url 'reels_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-film fs-1 text-success"></i><h5 class="card-title mt-3">تحلیل کامنت‌های ریلز</h5>
+                    <p class="card-text text-muted">بینش عمیق در مورد تعاملات زیر ویدیوهای ریلز شما.</p>
+                </div></div></a>
+            </div>
+             <div class="col">
+                <a href="{% url 'content_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-calendar-week fs-1 text-purple"></i><h5 class="card-title mt-3">تحلیل استوری‌های شما</h5>
+                    <p class="card-text text-muted">بررسی الگوی ارسال استوری و مشاهده نمودارهای تعاملی.</p>
+                </div></div></a>
+            </div>
+             <div class="col">
+                <a href="{% url 'posts_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-file-post fs-1 text-orange"></i><h5 class="card-title mt-3">تحلیل پست‌های شما</h5>
+                    <p class="card-text text-muted">بررسی الگوی ارسال پست‌های شما و آمار کلی.</p>
+                </div></div></a>
+            </div>
+        </div>
+
+        <h3 class="border-bottom pb-2 mb-3 mt-5">داشبوردهای استراتژی و بازار</h3>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+                <a href="{% url 'inspiration_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-bookmark-star-fill fs-1 text-warning"></i><h5 class="card-title mt-3">تحلیل منابع الهام</h5>
+                    <p class="card-text text-muted">مشاهده حساب‌هایی که بیشترین پست را از آنها ذخیره کرده‌اید.</p>
+                </div></div></a>
+            </div>
+            <div class="col">
+                <a href="{% url 'strategy_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-search fs-1 text-info"></i><h5 class="card-title mt-3">تحلیل جستجوهای شما</h5>
+                    <p class="card-text text-muted">مشاهده رقبا و ترندهایی که جستجو کرده‌اید.</p>
+                </div></div></a>
+            </div>
+            <div class="col">
+                <a href="{% url 'shopping_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-bag-check-fill fs-1 text-success"></i><h5 class="card-title mt-3">تحلیل علاقه‌مندی‌های خرید</h5>
+                    <p class="card-text text-muted">بررسی محصولات و فروشگاه‌هایی که مشاهده کرده‌اید.</p>
+                </div></div></a>
+            </div>
+            <div class="col">
+                <a href="{% url 'link_history_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-box-arrow-up-right fs-1 text-primary"></i><h5 class="card-title mt-3">تحلیل تاریخچه لینک‌ها</h5>
+                    <p class="card-text text-muted">مشاهده وب‌سایت‌هایی که از اینستاگرام بازدید کرده‌اید.</p>
+                </div></div></a>
+            </div>
+             <div class="col">
+                <a href="{% url 'liked_posts_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-hand-thumbs-up-fill fs-1 text-danger"></i><h5 class="card-title mt-3">تحلیل پست‌های لایک شده</h5>
+                    <p class="card-text text-muted">بررسی حساب‌هایی که بیشترین پست را از آنها لایک کرده‌اید.</p>
+                </div></div></a>
+            </div>
+             <div class="col">
+                <a href="{% url 'watched_videos_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-play-btn-fill fs-1 text-secondary"></i><h5 class="card-title mt-3">تحلیل ویدیوهای مشاهده شده</h5>
+                    <p class="card-text text-muted">مشاهده سازندگانی که بیشترین ویدیو را از آنها دیده‌اید.</p>
+                </div></div></a>
+            </div>
+             <div class="col">
+                <a href="{% url 'liked_comments_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-chat-right-heart-fill fs-1 text-warning"></i><h5 class="card-title mt-3">تحلیل کامنت‌های لایک شده</h5>
+                    <p class="card-text text-muted">بررسی نظرات و کاربرانی که مورد توجه شما بوده‌اند.</p>
+                </div></div></a>
+            </div>
+        </div>
+
+        <h3 class="border-bottom pb-2 mb-3 mt-5">داشبوردهای امنیت و حریم خصوصی</h3>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5">
+            <div class="col">
+                <a href="{% url 'security_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-shield-lock-fill fs-1 text-primary"></i><h5 class="card-title mt-3">گزارش فعالیت ورود</h5>
+                    <p class="card-text text-muted">بررسی تاریخچه ورود به حساب برای شناسایی فعالیت مشکوک.</p>
+                </div></div></a>
+            </div>
+            <div class="col">
+                <a href="{% url 'insights_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-graph-up-arrow fs-1 text-success"></i><h5 class="card-title mt-3">داشبورد اینسایت رسمی</h5>
+                    <p class="card-text text-muted">نمایش خلاصه عملکرد پیج بر اساس معیارهای اینستاگرام.</p>
+                </div></div></a>
+            </div>
+             <div class="col">
+                <a href="{% url 'my_unfollows_analyzer:report' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-person-dash-fill fs-1 text-info"></i><h5 class="card-title mt-3">گزارش آنفالوهای شما</h5>
+                    <p class="card-text text-muted">لیست حساب‌هایی که شما اخیراً آنفالو کرده‌اید.</p>
+                </div></div></a>
+            </div>
+             <div class="col">
+                <a href="{% url 'privacy_analyzer:report_blocked' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-slash-circle-fill fs-1 text-danger"></i><h5 class="card-title mt-3">گزارش حساب‌های بلاک شده</h5>
+                    <p class="card-text text-muted">مشاهده و مدیریت لیست حساب‌های بلاک شده.</p>
+                </div></div></a>
+            </div>
+
+             <div class="col">
+                <a href="{% url 'privacy_analyzer:report_restricted' %}" class="card-link"><div class="card h-100 text-center"><div class="card-body">
+                    <i class="bi bi-exclamation-octagon-fill fs-1 text-warning"></i><h5 class="card-title mt-3">گزارش حساب‌های محدود شده</h5>
+                    <p class="card-text text-muted">مشاهده و مدیریت لیست حساب‌های محدود شده (Restrict).</p>
+                </div></div></a>
+            </div>
+
+            <div class="col">
+                <a href="{% url 'time_analyzer:report' %}" class="card-link">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-clock-history fs-1 text-primary"></i>
+                            <h5 class="card-title mt-3">گزارش مدیریت زمان</h5>
+                            <p class="card-text text-muted">بررسی و تحلیل زمان صرف شده شما در اینستاگرام.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col">
+                <a href="{% url 'pending_requests_analyzer:report' %}" class="card-link">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="bi bi-person-plus-fill fs-1 text-primary"></i>
+                            <h5 class="card-title mt-3">درخواست‌های فالو ارسالی</h5>
+                            <p class="card-text text-muted">مشاهده لیست درخواست‌های فالو که ارسال کرده‌اید و در انتظار تایید هستند.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+    <div class="col">
+        <a href="{% url 'viewed_posts_analyzer:report' %}" class="card-link">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="bi bi-eye-fill fs-1 text-info"></i>
+                    <h5 class="card-title mt-3">تحلیل پست‌های مشاهده شده</h5>
+                    <p class="card-text text-muted">ببینید الگوریتم چه پست‌هایی را بیشتر به شما نمایش می‌دهد.</p>
+                </div>
+            </div>
+        </a>
+    </div>
+    <div class="col">
+        <a href="{% url 'ad_strategy_analyzer:report' %}" class="card-link">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="bi bi-bullseye fs-1 text-danger"></i>
+                    <h5 class="card-title mt-3">مهندسی معکوس تبلیغات</h5>
+                    <p class="card-text text-muted">ببینید چه کسانی و چرا شما را با تبلیغات هدف گرفته‌اند.</p>
+                </div>
+            </div>
+        </a>
+    </div>
+ <div class="col">
+        <a href="{% url 'dm_analyzer:report' %}" class="card-link">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="bi bi-send-fill fs-1 text-success"></i>
+                    <h5 class="card-title mt-3">تحلیل پیام‌های دایرکت</h5>
+                    <p class="card-text text-muted">شناسایی پرتعامل‌ترین گفتگوها و مشتریان VIP شما.</p>
+                </div>
+            </div>
+        </a>
+    </div>
+    <div class="col">
+        <a href="{% url 'off_platform_analyzer:report' %}" class="card-link">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="bi bi-arrows-fullscreen fs-1 text-dark"></i>
+                    <h5 class="card-title mt-3">تحلیل فعالیت‌های خارج از پلتفرم</h5>
+                    <p class="card-text text-muted">ببینید کدام وب‌سایت‌ها فعالیت شما را با اینستاگرام به اشتراک می‌گذارند.</p>
+                </div>
+            </div>
+        </a>
+    </div>
+        </div>
+    </div>
+    {% endif %}
+{% endblock %}

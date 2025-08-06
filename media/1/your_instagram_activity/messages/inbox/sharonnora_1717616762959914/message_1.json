@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Sharon Nora"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1747997985027,
+      "content": "\u00d9\u00be\u00d8\u00a7\u00d8\u00b4\u00d8\u00a7 \u00d8\u00a8\u00d8\u00a7 \u00d8\u00aa\u00d9\u0088",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Sharon Nora",
+  "is_still_participant": true,
+  "thread_path": "inbox/sharonnora_1717616762959914",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,35 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <h2>داشبورد مخاطبان: تحلیل مخاطبان خاموش (Ghost Followers)</h2>
+    <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+    <hr>
+
+    {% if error %}
+        <p style="color: red;"><strong>خطا:</strong> {{ error }}</p>
+    {% else %}
+        <div style="border: 1px solid #ccc; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <h3>آمار کلی مخاطبان خاموش</h3>
+            <p>این تحلیل، دنبال‌کنندگانی را نشان می‌دهد که در بازه زمانی داده‌های شما، هیچ‌کدام از استوری‌هایتان را لایک نکرده‌اند.</p>
+            <ul>
+                <li>تعداد کل دنبال‌کنندگان: <strong>{{ stats.total_followers }}</strong></li>
+                <li>تعداد مخاطبان فعال (لایک‌کننده استوری): <strong>{{ stats.active_followers }}</strong></li>
+                <li>تعداد مخاطبان خاموش شناسایی شده: <strong>{{ stats.total_ghosts }}</strong></li>
+                <li>درصد مخاطبان خاموش: <strong><span dir="ltr">{{ stats.ghost_percentage }}</span></strong></li>
+            </ul>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 20px; border-radius: 8px;">
+            <h3>لیست نمونه‌ای از مخاطبان خاموش (۱۰۰ نفر اول)</h3>
+            {% if ghost_followers_list %}
+                <ul style="column-count: 3; direction: ltr;">
+                {% for username in ghost_followers_list %}
+                    <li>{{ username }}</li>
+                {% endfor %}
+                </ul>
+            {% else %}
+                <p>هیچ مخاطب خاموشی یافت نشد. تبریک! همه فعال هستند.</p>
+            {% endif %}
+        </div>
+    {% endif %}
+{% endblock %}

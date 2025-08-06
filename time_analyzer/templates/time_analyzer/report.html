@@ -1,0 +1,50 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد سلامت حساب: گزارش مدیریت زمان</h2>
+            <a href="{% url 'dashboard' %}" class="btn btn-secondary btn-sm">
+                <i class="bi bi-arrow-right-circle me-2"></i>بازگشت به داشبورد اصلی
+            </a>
+        <hr>
+        
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <div class="row text-center mb-4">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">میانگین زمان استفاده روزانه</h5>
+                            <p class="card-text display-5"><span dir="ltr">{{ stats.average_minutes }}</span> دقیقه</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">تعداد روزهای دارای فعالیت</h5>
+                            <p class="card-text display-5">{{ stats.total_days }}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h4>نقشه حرارتی زمان صرف شده در اینستاگرام (دقیقه در هر ساعت)</h4>
+                </div>
+                <div class="card-body">
+                    {% if result_image_url %}
+                        <img src="{{ result_image_url }}" alt="نقشه حرارتی زمان صرف شده" style="max-width: 100%;">
+                    {% else %}
+                        <p>داده‌ای برای ساخت نمودار یافت نشد.</p>
+                    {% endif %}
+                </div>
+                <div class="card-footer">
+                    <small class="text-muted">بر اساس فایل: <code>time_spent_on_instagram.json</code></small>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

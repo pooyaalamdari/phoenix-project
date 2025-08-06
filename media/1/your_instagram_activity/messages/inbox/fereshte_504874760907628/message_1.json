@@ -1,0 +1,63 @@
+{
+  "participants": [
+    {
+      "name": "fereshte"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1737647586323,
+      "content": "\u00f0\u009f\u0098\u0082\u00f0\u009f\u0098\u0082",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fereshte",
+      "timestamp_ms": 1737641094534,
+      "content": "\u00db\u008c\u00d8\u00a7 \u00d8\u00a7\u00d8\u00a8\u00d9\u0084\u00d9\u0081\u00d8\u00b6\u00f0\u009f\u0098\u0085",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3551861746923995371"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fereshte",
+      "timestamp_ms": 1735383859632,
+      "content": "\u00d9\u0085\u00d8\u00b1\u00d8\u00b3\u00db\u008c\u00db\u008c\u00db\u008c",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fereshte",
+      "timestamp_ms": 1735383856862,
+      "content": "\u00ce\u0088\u00ce\u00ba\u00ce\u00b1\u00ce\u00bd\u00ce\u00b5 like \u00cf\u0083\u00ce\u00b5 \u00ce\u00ad\u00ce\u00bd\u00ce\u00b1 \u00ce\u00bc\u00ce\u00ae\u00ce\u00bd\u00cf\u0085\u00ce\u00bc\u00ce\u00b1",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1735362376299,
+      "content": "\u00d8\u00ae\u00db\u008c\u00d9\u0084\u00db\u008c \u00d9\u0085\u00d8\u00a8\u00d8\u00a7\u00d8\u00b1\u00da\u00a9\u00d9\u0087 \u00f0\u009f\u0098\u008d",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "fereshte",
+          "timestamp": 1735383856
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "fereshte",
+  "is_still_participant": true,
+  "thread_path": "inbox/fereshte_504874760907628",
+  "magic_words": [
+    
+  ]
+}

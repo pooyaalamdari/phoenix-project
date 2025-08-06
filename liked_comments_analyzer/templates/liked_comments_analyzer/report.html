@@ -1,0 +1,53 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد محتوا: تحلیل کامنت‌های لایک شده توسط شما</h2>
+        <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+        <hr>
+
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <p>تعداد کل کامنت‌های لایک شده: <strong>{{ total_liked_comments }}</strong></p>
+            <small>بر اساس فایل: <code>liked_comments.json</code></small>
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header"><h4>برترین نویسندگان کامنت (که شما لایک کرده‌اید)</h4></div>
+                        <div class="card-body">
+                            {% if top_authors %}
+                                <ol class="list-group list-group-flush">
+                                {% for author, count in top_authors %}
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        @{{ author }}
+                                        <span class="badge bg-primary rounded-pill">{{ count }} لایک</span>
+                                    </li>
+                                {% endfor %}
+                                </ol>
+                            {% else %}
+                                <p>داده‌ای یافت نشد.</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header"><h4>پرتکرارترین ایموجی‌ها در کامنت‌های لایک شده</h4></div>
+                        <div class="card-body">
+                            {% if top_emojis %}
+                                <div style="font-size: 24px; direction: ltr;">
+                                {% for emoji, count in top_emojis %}
+                                    <span title="{{ count }} بار تکرار">{{ emoji }}</span>
+                                {% endfor %}
+                                </div>
+                            {% else %}
+                                <p>هیچ ایموجی یافت نشد.</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

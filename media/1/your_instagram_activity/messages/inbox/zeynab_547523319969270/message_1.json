@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "zeynab"
+    },
+    {
+      "name": "pooya"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "zeynab",
+      "timestamp_ms": 1743104888995,
+      "content": "\u00e2\u009d\u00a4",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pooya",
+      "timestamp_ms": 1743102979708,
+      "content": "\u00d9\u0085\u00d8\u00b1\u00d8\u00b3\u00db\u008c \u00d8\u00b2\u00d9\u0086 \u00d8\u00af\u00d8\u00a7\u00db\u008c\u00db\u008c \n\u00d8\u00ae\u00db\u008c\u00d9\u0084\u00db\u008c \u00d9\u0084\u00d8\u00b7\u00d9\u0081 \u00da\u00a9\u00d8\u00b1\u00d8\u00af\u00db\u008c\u00d9\u0086 \u00e2\u009d\u00a4\u00ef\u00b8\u008f",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zeynab",
+      "timestamp_ms": 1743102885853,
+      "content": "\u00d9\u00be\u00d9\u0088\u00d9\u008a\u00d8\u00a7 \u00d8\u00ac\u00d8\u00a7\u00d9\u0086 \u00d8\u00aa\u00d9\u0088\u00d9\u0084\u00d8\u00af\u00d8\u00aa \u00d9\u0085\u00d8\u00a8\u00d8\u00a7\u00d8\u00b1\u00da\u00a9 \u00d8\u00a7\u00d9\u0086\u00d8\u00b4\u00d8\u00a7\u00d9\u0084\u00d9\u0084\u00d9\u0087 \u00d8\u00a8\u00d9\u0087 \u00d8\u00a8\u00d9\u0087\u00d8\u00aa\u00d8\u00b1\u00db\u008c\u00d9\u0086\u00d9\u0087\u00d8\u00a7 \u00d8\u00a8\u00d8\u00b1\u00d8\u00b3\u00db\u008c",
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3597727808995189680"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zeynab",
+      "timestamp_ms": 1736961971655,
+      "content": "\u00f0\u009f\u0091\u008f",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "pooya",
+          "timestamp": 1736962026
+        }
+      ],
+      "share": {
+        "link": "https://instagram.com/stories/pooya.gh.alamdari/3546212074742109736"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "zeynab",
+  "is_still_participant": true,
+  "thread_path": "inbox/zeynab_547523319969270",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,47 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h2 class="mb-3">داشبورد ارتباطات: تحلیل ارتباطات یک‌طرفه</h2>
+        <a href="{% url 'dashboard' %}">بازگشت به داشبورد اصلی</a>
+        <hr>
+
+        {% if error %}
+            <div class="alert alert-danger">{{ error }}</div>
+        {% else %}
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card mb-3">
+                        <div class="card-header"><h4>خلاصه آمار</h4></div>
+                        <div class="card-body">
+                            <p>مجموع دنبال‌شوندگان (Following): <strong>{{ stats.total_following }}</strong></p>
+                            <p>مجموع دنبال‌کنندگان (Followers): <strong>{{ stats.total_followers }}</strong></p>
+                            <hr>
+                            <p>دنبال‌شوندگان بدون فالو بک: <strong>{{ stats.unreciprocated_count }}</strong></p>
+                            <p>درصد ارتباطات یک‌طرفه: <strong><span dir="ltr">{{ stats.percentage }}</span></strong></p>
+                        </div>
+                        <div class="card-footer">
+                            <small class="text-muted">بر اساس فایل‌های: <code>following.json</code> و <code>followers_1.json</code></small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-8">
+                    <div class="card">
+                        <div class="card-header"><h4>لیست نمونه‌ای از حساب‌هایی که شما را دنبال نمی‌کنند (۲۰۰ نفر اول)</h4></div>
+                        <div class="card-body" style="height: 400px; overflow-y: auto;">
+                            {% if unreciprocated_list %}
+                                <ul class="list-group list-group-flush" style="direction: ltr;">
+                                {% for username in unreciprocated_list %}
+                                    <li class="list-group-item">{{ username }}</li>
+                                {% endfor %}
+                                </ul>
+                            {% else %}
+                                <p>هیچ حساب یک‌طرفه‌ای یافت نشد. تبریک!</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

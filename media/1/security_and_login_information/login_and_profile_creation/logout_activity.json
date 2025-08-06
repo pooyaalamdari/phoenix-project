@@ -1,0 +1,42 @@
+{
+  "account_history_logout_history": [
+    {
+      "title": "2024-08-16T16:40:58+00:00",
+      "media_map_data": {
+        
+      },
+      "string_map_data": {
+        "Cookie Name": {
+          "href": "",
+          "value": "*************************zE2",
+          "timestamp": 0
+        },
+        "IP Address": {
+          "href": "",
+          "value": "57.129.24.131",
+          "timestamp": 0
+        },
+        "Port": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Language Code": {
+          "href": "",
+          "value": "en",
+          "timestamp": 0
+        },
+        "Time": {
+          "href": "",
+          "value": "",
+          "timestamp": 1723826458
+        },
+        "User Agent": {
+          "href": "",
+          "value": "Instagram 318.0.7.22.109 (iPad7,5; iPadOS 15_1; en_AF@calendar=gregorian; en; scale=2.00; 750x1334; 565151867) AppleWebKit/420+",
+          "timestamp": 0
+        }
+      }
+    }
+  ]
+}
